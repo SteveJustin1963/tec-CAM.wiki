@@ -137,4 +137,6 @@ Cameras or imaging system with low dark current are particularly useful in low l
 
 ## Ref
 - VGA Camera Module OV7670 for Arduino Projects ; https://www.auselectronicsdirect.com.au/vga-camera-module-ov7670-for-arduino-projects?gclid=CjwKCAiAwomeBhBWEiwAM43YIAIH_KB1FPMqqdgdTUid6Jfwcj3KkzG4dkJRb2cCw2uiRc1OXnZcUhoCSp0QAvD_BwE
-- 
+- https://github.com/adafruit/Adafruit_OV7670
+- https://circuitdigest.com/microcontroller-projects/how-to-use-ov7670-camera-module-with-arduino
+
