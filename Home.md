@@ -143,6 +143,7 @@ Cameras or imaging system with low dark current are particularly useful in low l
 - https://circuitdigest.com/microcontroller-projects/how-to-use-ov7670-camera-module-with-arduino
 - https://circuitdigest.com/tutorial/what-is-pwm-pulse-width-modulation
 - https://www.instructables.com/OV7670-Arduino-Camera-Sensor-Module-Framecapture-T/
+- https://www.spinelelectronics.com/SC13MPA
 
 
 
