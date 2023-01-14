@@ -134,6 +134,14 @@ The value "12 mV/s at 60℃" refers to the dark current of a camera or imaging s
 Dark current is an important factor in determining the overall image quality of a camera, as it can cause noise in the image and affect the signal-to-noise ratio. The lower the dark current, the less noise will be present in the image and the higher the image quality will be.
 Cameras or imaging system with low dark current are particularly useful in low light conditions, as they are less affected by dark current noise, allowing for higher image quality.
 
+## VC0706 is a serial communication protocol 
+that is used to control and communicate with image sensors and other imaging devices. It is commonly used in digital cameras, surveillance cameras, and other imaging systems. The protocol is developed by VLSI Solution, a Finnish company that specializes in image sensor technology.
+The VC0706 protocol is compatible with a variety of image sensors and processors, including the company's own sensors, and it provides a wide range of features and functionality, such as image capture, video streaming, image compression, and image processing. The protocol allows the host device to control various camera functions, such as exposure, white balance, focus, and image quality.
+It provides a simple and easy-to-use interface for controlling the image sensor and it allows for fast and efficient communication with the camera. Being compatible with VC0706 means that the device can communicate and be controlled using this protocol. This compatibility can be useful for developers who are looking to integrate imaging functionality into their products and want to use a well-established and widely supported protocol.
+
+
+
+
 
 ## Ref
 - VGA Camera Module OV7670 for Arduino Projects ; https://www.auselectronicsdirect.com.au/vga-camera-module-ov7670-for-arduino-projects?gclid=CjwKCAiAwomeBhBWEiwAM43YIAIH_KB1FPMqqdgdTUid6Jfwcj3KkzG4dkJRb2cCw2uiRc1OXnZcUhoCSp0QAvD_BwE
